@@ -87,11 +87,18 @@ I work across satellite communication, RF systems, antenna design, embedded firm
 <h2 align="center">✦ GITHUB ACTIVITY</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TRUSHALIPHATAK&show_icons=true&hide_border=true&bg_color=090B1A&title_color=E879A8&text_color=E8E5F0&icon_color=A77BCA"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TRUSHALIPHATAK&layout=compact&hide_border=true&bg_color=090B1A&title_color=E879A8&text_color=E8E5F0"/>
+  <img height="165"
+    src="https://github-stats-extended.vercel.app/api?username=TRUSHALIPHATAK&show_icons=true&hide_border=true&bg_color=090B1A&title_color=E879A8&text_color=E8E5F0&icon_color=A77BCA"
+  />
+  <img height="165"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=TRUSHALIPHATAK&layout=compact&hide_border=true&bg_color=090B1A&title_color=E879A8&text_color=E8E5F0"
+  />
 </p>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TRUSHALIPHATAK&hide_border=true&background=090B1A&ring=E879A8&fire=A77BCA&currStreakLabel=E879A8&sideNums=E8E5F0&currStreakNum=E8E5F0&sideLabels=A77BCA&dates=A77BCA"/>
+  <img
+    src="https://streak-stats.demolab.com?user=TRUSHALIPHATAK&hide_border=true&background=090B1A&ring=E879A8&fire=A77BCA&currStreakLabel=E879A8&sideNums=E8E5F0&currStreakNum=E8E5F0&sideLabels=A77BCA&dates=A77BCA"
+  />
 </p>
 
 ---
