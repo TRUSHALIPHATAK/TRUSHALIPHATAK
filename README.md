@@ -6,7 +6,7 @@
 <h3 align="center">Building at the intersection of Space, Hardware & Intelligence.</h3>
 
 <p align="center">
-  <a href="www.linkedin.com/in/trushali-phatak-9980b8373"><img src="https://img.shields.io/badge/LINKEDIN-24183F?style=for-the-badge&logo=linkedin&logoColor=E8B5D0"/></a>
+  <a href="https://www.linkedin.com/in/trushali-phatak-9980b8373"><img src="https://img.shields.io/badge/LINKEDIN-24183F?style=for-the-badge&logo=linkedin&logoColor=E8B5D0"/></a>
   <a href="mailto:trushaliphatak@gmail.com"><img src="https://img.shields.io/badge/EMAIL-38245F?style=for-the-badge&logo=gmail&logoColor=FFFFFF"/></a>
   <a href="https://github.com/TRUSHALIPHATAK"><img src="https://img.shields.io/badge/GITHUB-090B1A?style=for-the-badge&logo=github&logoColor=E879A8"/></a>
 </p>
@@ -107,7 +107,7 @@ I work across satellite communication, RF systems, antenna design, embedded firm
 <h3 align="center">Have an interesting mission in mind?</h3>
 <p align="center">Let's connect, collaborate and build something meaningful.</p>
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LET'S_CONNECT-8756A8?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/trushali-phatak-9980b8373"><img src="https://img.shields.io/badge/LET'S_CONNECT-8756A8?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
 <p align="center"><i>Curiosity beyond Earth. Engineering without boundaries.</i></p>
